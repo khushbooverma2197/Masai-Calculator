@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Masai Calculator</title>
+<style>
+       body {
+           display: flex;
+           flex-direction: column;
+           align-items: center;
+           font-family: Arial, sans-serif;
+           background: #fafafa;
+       }
+       h2 {
+           margin-top: 40px;
+           margin-bottom: 20px;
+       }
+       .calculator {
+           background: #fff;
+           padding: 30px 20px;
+           border-radius: 10px;
+           box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+           display: flex;
+           flex-direction: column;
+           align-items: center;
+       }
+       .display {
+           width: 220px;
+           height: 40px;
+           margin-bottom: 18px;
+           font-size: 22px;
+           border: 1px solid #ccc;
+           border-radius: 7px;
+           text-align: right;
+           padding: 6px;
+           background: #eee;
+       }
+       .buttons {
+           display: grid;
+           grid-template-columns: repeat(4, 55px);
+           gap: 10px;
+       }
+       .btn {
+           height: 50px;
+           font-size: 22px;
+           border: none;
+           border-radius: 8px;
+           background: #222;
+           color: #fff;
+           cursor: pointer;
+           transition: background 0.2s;
+       }
+       .btn:hover {
+           background: #444;
+       }
+       .btn-red {
+           background: #f44336;
+           color: #fff;
+       }
+       .btn-grey {
+           background: #eee;
+           color: #222;
+       }
+</style>
+</head>
+<body>
+<h2>Masai Calculator</h2>
+<div class="calculator">
+<input class="display" type="text" disabled>
+<div class="buttons">
+<button class="btn btn-grey">1</button>
+<button class="btn btn-grey">2</button>
+<button class="btn btn-grey">3</button>
+<button class="btn">+</button>
+<button class="btn btn-grey">4</button>
+<button class="btn btn-grey">5</button>
+<button class="btn btn-grey">6</button>
+<button class="btn">-</button>
+<button class="btn btn-grey">7</button>
+<button class="btn btn-grey">8</button>
+<button class="btn btn-grey">9</button>
+<button class="btn">*</button>
+<button class="btn btn-red">C</button>
+<button class="btn btn-grey">0</button>
+<button class="btn">/</button>
+<button class="btn">=</button>
+</div>
+</div>
+</body>
+</html>
